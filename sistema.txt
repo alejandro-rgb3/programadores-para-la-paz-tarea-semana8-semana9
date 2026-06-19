@@ -1,0 +1,13 @@
+Qué información muestra cada comando:
+uname -a: muestra informacion del sistema operativo. nombre de la maquina, version del kernel, fecha, 
+sistema operativo...
+whoami: muestra el nombre de usuario con el que estoy conectado en el sistema 
+
+Por qué es útil conocer información del sistema cuando se administra un servidor: 
+1. es importante vporque sabemos como encontrar problemas rapidamente, conocer la arquitectura, sus recursor 
+y asi encontrar fallos y compatibilidad 
+2. facilita las actualizaciones, al conocer el sistema operativo evita intaler parches que no son compatibles 
+con el servidor 
+3. mejora el rendimiento y la seguridad haciendo mas eficiente el ajuste de procesos ya que se conoce 
+informacion del sistema en cuanto a seguridad permite verificar archivos, usuarios y configuraciones 
+reduciendo el riesgo de acceso no autorizado.

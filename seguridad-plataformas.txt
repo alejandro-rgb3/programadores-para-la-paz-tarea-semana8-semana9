@@ -1,0 +1,5 @@
+Proteger contraseñas: las contraseñas debe tener requisitos como minimo 8caracteres, mayusculas, numeros, etc  
+No compartir credenciales
+No compartir datos sensibles y proteccion de datos personales
+Mantener software actualizado: para realizar pruebas de porteccion y patches de seguridad mejorados 
+usar conecciones seguras

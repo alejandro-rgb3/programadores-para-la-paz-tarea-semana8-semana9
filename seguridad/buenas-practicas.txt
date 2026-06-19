@@ -1,0 +1,3 @@
+usar contraseñas fuertes y no hacerlas publicas 
+activar autenticacion de dos factores, osae un segundo nivel de verificacion 
+tener el software actualizado 
