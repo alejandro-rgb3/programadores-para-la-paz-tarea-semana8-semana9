@@ -1,0 +1,5 @@
+$ curl http://localhost:3000
+Servidor activo y funcionando
+
+$ curl http://localhost:3000/estado
+{"estado":"Servidor funcionando","servicio":"API comunitaria"}

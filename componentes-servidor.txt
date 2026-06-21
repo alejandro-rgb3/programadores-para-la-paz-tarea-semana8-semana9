@@ -1,0 +1,14 @@
+Sistema operativo: El sistema operativo es el software que coordina y dirige todos los servicios y aplicaciones que 
+utiliza el usuario en una computadora, por eso es el más importante y fundamental.
+
+Node.js: es un entorno de ejecucion de javascript del lado del servidor, permite ejecutar codigo de javascript 
+fuera del naavegador. es ideal para crear servidores web, apis y herramientas de linea de comandos.
+
+Aplicación server.js: es un archivo usado para ecribir y ejecutar codigo para correr y ejecutar servidores creado 
+con node.js. importa express, que facilita la creacion de rutas y manejar peticiones de http.
+
+Puerto: el puerto es donde el servidor escucha peticiones, El puerto permite tener varios servicios distintos en 
+la misma máquina.
+
+Logs: Los logs son registros de actividad que genera una aplicación o un servidor. Muestran eventos importantes: 
+arranque, errores, solicitudes recibidas, respuestas enviadas, etc.
